@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe Pro</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Tic Tac Toe</h1>
+
+    <!-- ✅ Mode Selection -->
+    <div id="modeSelection">
+        <h2>Select Game Mode</h2>
+        <button onclick="startGame('pvp')">🤺Player vs Player</button>
+        <button onclick="startGame('ai')">🤖 Player vs Computer</button>
+    </div>
+
+    <!-- Hidden until mode selected -->
+    <div id="gameArea" style="display:none;">
+
+        <div class="scoreboard">
+            <p>X Wins: <span id="xScore">0</span></p>
+            <p>O Wins: <span id="oScore">0</span></p>
+        </div>
+
+        <div class="board" id="board"></div>
+
+        <h2 id="status"></h2>
+
+        <button onclick="restartGame()">Restart</button>
+        <button onclick="goHome()">Change Mode</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
